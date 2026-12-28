@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">My Smart Dashboard</string>
+    <string name="widget_description">Clock, weather, shortcuts and tasks dashboard</string>
+</resources>
