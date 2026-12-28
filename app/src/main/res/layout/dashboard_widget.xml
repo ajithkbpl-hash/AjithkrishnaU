@@ -1,0 +1,24 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:padding="16dp" android:background="#17243B">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="MY DASHBOARD" android:textColor="#B9C8E2" android:textSize="11sp" android:letterSpacing="0.12"/>
+    <TextClock android:id="@+id/widget_clock" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:format12Hour="h:mm a" android:format24Hour="HH:mm" android:textColor="#FFFFFF"
+        android:textSize="34sp" android:fontFamily="sans"/>
+    <TextView android:id="@+id/widget_date" android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Your daily overview" android:textColor="#C7D2E8" android:textSize="12sp"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:layout_marginTop="10dp" android:layout_marginBottom="10dp" android:background="#42516B"/>
+    <TextView android:id="@+id/widget_weather" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="Weather: open app to refresh" android:textColor="#FFFFFF" android:textSize="14sp"/>
+    <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"
+        android:text="QUICK ACCESS" android:textColor="#B9C8E2" android:textSize="10sp"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+        <TextView android:id="@+id/widget_gmail" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:gravity="center" android:text="✉ Gmail" android:textColor="#FFFFFF" android:textSize="13sp" android:background="#304365"/>
+        <TextView android:id="@+id/widget_calendar" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1"
+            android:layout_marginStart="8dp" android:gravity="center" android:text="▦ Calendar" android:textColor="#FFFFFF" android:textSize="13sp" android:background="#304365"/>
+    </LinearLayout>
+    <TextView android:id="@+id/widget_tasks" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:layout_marginTop="10dp" android:text="TO-DO  •  Open app to manage tasks" android:textColor="#FFFFFF" android:textSize="12sp"/>
+</LinearLayout>
